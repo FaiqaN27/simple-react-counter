@@ -1,0 +1,80 @@
+/* Full center layout */
+.counter-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4b79a1, #283e51);
+  padding: 20px;
+}
+
+/* Card box */
+.counter-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px 50px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  width: 350px;
+}
+
+/* Heading */
+.main-heading {
+  font-size: 60px;
+  color: #fff;
+  margin-bottom: 15px;
+  display: block;
+  font-weight: 400;
+}
+
+/* Number Styling */
+.counter-number {
+  font-size: 80px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 25px;
+  display: block;
+}
+
+/* Buttons container */
+.counter-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* Icon buttons */
+.icon-btn {
+  flex: 1;
+  border: none;
+  font-size: 30px;
+  padding: 12px 0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  color: white;
+}
+
+/* Specific button colors */
+.icon-btn.add {
+  background: #28a745;
+}
+.icon-btn.subtract {
+  background: #dc3545;
+}
+.icon-btn.reset {
+  background: #007bff;
+}
+
+/* Hover animation */
+.icon-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-3px);
+}
+
+/* Click animation */
+.icon-btn:active {
+  transform: scale(0.95);
+}
